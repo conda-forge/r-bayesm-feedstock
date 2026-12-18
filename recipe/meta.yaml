@@ -3,7 +3,7 @@
 
 package:
   name: r-bayesm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d207debbb7c6a4e37ed2b45336df156e454f3a214d90d24e1bca8a2ba8704999
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
